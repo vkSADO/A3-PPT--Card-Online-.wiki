@@ -1,4 +1,3 @@
-# Conceito e Design do Jogo
 
 O PPT Online propõe uma releitura do jogo clássico Pedra–Papel–Tesoura, adicionando profundidade estratégica sem aumentar significativamente a complexidade das regras.
 
