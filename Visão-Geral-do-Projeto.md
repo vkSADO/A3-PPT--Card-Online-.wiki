@@ -13,7 +13,7 @@ O **PPT Online** é um jogo digital multiplayer síncrono 1v1 baseado em uma var
 Jogos Digitais / Entretenimento
 
 ## Público-alvo
-Jogadores casuais que buscam partidas rápidas, acessíveis e sem fricção de cadastro.
+Jogadores ocasionais e estudantes que buscam partidas rápidas, acessíveis e sem fricção de cadastro.
 
 ## Objetivo geral
 Desenvolver um sistema distribuído funcional que demonstre, na prática, conceitos de sistemas distribuídos aplicados a um domínio real.
