@@ -19,4 +19,3 @@
 
 ##  Justificativas
 - [Justificativa Técnica e Pedagógica](Justificativa-Tecnica-e-Pedagogica)
-- [Architecture Decision Records](ARCHITECTURE_DECISIONS)
