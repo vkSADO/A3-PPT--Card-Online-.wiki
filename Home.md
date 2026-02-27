@@ -1,4 +1,4 @@
-# # Visão Geral do Projeto
+# Visão Geral do Projeto
 
 
 O **PPT Online** é um jogo digital multiplayer síncrono 1v1 baseado em uma variação estratégica de Pedra–Papel–Tesoura com cartas e blefe.
