@@ -1,7 +1,6 @@
 ##  PPT Online – Wiki
 
 - [Home](Home)
-- [Visão Geral do Projeto](Visão-Geral-do-Projeto)
 
 ##  Jogo
 - [Conceito e Design do Jogo](Conceito-e-Design-do-Jogo)
